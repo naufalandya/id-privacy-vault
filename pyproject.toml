@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "id-privacy-vault"
+version = "0.1.0"
+description = "Reversible Indonesian PII Tokenization Engine, Per-Route Privacy Scrubber & Tamper-Evident WORM Audit Ledger."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "id-privacy-vault contributors" }]
+keywords = [
+    "privacy",
+    "pii",
+    "indonesia",
+    "nik",
+    "npwp",
+    "tokenization",
+    "aes-gcm",
+    "worm-ledger",
+    "ed25519",
+    "ai-security",
+    "uu-pdp",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security :: Cryptography",
+]
+dependencies = [
+    "cryptography>=42.0.0",
+    "fastapi>=0.111.0",
+    "pydantic>=2.7.0",
+    "uvicorn>=0.30.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "httpx>=0.27.0",
+]
+
+[project.scripts]
+id-privacy-vault = "id_privacy_vault.interfaces.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-ra"

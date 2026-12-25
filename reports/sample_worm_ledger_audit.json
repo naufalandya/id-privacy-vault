@@ -1,0 +1,152 @@
+{
+  "generated_at_utc": "2026-12-25T19:42:32.559711Z",
+  "public_key_id": "028ee8f45715317a",
+  "hash_algorithm": "SHA-256",
+  "signature_algorithm": "Ed25519",
+  "cross_tenant_attempt_blocked": true,
+  "zero_raw_pii_verified": true,
+  "leaked_sentinels": [],
+  "verification": {
+    "valid": true,
+    "total_entries": 4,
+    "verified_entries": 4,
+    "broken_lines": [],
+    "errors": [],
+    "retention_compliant": true,
+    "min_retention_days": 365,
+    "head_hash": "647cd7ab5813d53287e862e778682a5ed5d7f60f5846e4bd9e5da5819d36e8db"
+  },
+  "entries": [
+    {
+      "seq": 1,
+      "event": {
+        "event_id": "evt_3171062a042d440c",
+        "timestamp_utc": "2026-12-25T19:42:32.542959Z",
+        "event_type": "SCRUB",
+        "tenant_id": "tenant-alpha",
+        "session_id": "sess-001",
+        "route_name": "enterprise-standard",
+        "entity_counts": {
+          "BANK_ACCOUNT": 1,
+          "EMAIL": 1,
+          "ID_ADDRESS": 1,
+          "MSISDN": 1,
+          "NIK": 1,
+          "NPWP": 1,
+          "PAYMENT_CARD": 1
+        },
+        "tokens_touched": [
+          "<TOK:NIK:973eaf60>",
+          "<TOK:NPWP:5810f878>",
+          "<TOK:MSISDN:f7686b93>",
+          "<TOK:EMAIL:a57eb783>",
+          "<TOK:BANK_ACCOUNT:c0edacd3>",
+          "<TOK:ID_ADDRESS:ee31392c>"
+        ],
+        "input_sha256": "4d402da749e102b564fd6fe23e082717f8ec67099e0b0041d1d6e45e3427fe8b",
+        "output_sha256": "544caa3befd1f750a14d2b39fed884ff4bb3254c4cb611055e21037c7500fbec",
+        "retention_days": 365,
+        "retention_expires_utc": "2027-12-25T19:42:32.542959Z",
+        "status": "OK",
+        "reason": ""
+      },
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "entry_hash": "3afa47ac0be3f4db4357945fceccb57cc55c9819f58f1b4fa041fb59e087aaf9",
+      "signature_b64": "AzB3M6CLilfoyVIQPoNlyLHa/tFTjkNg8QoQxmtQwKYcYBFI7YlS3FZ/CjUueYE09angOsCbRZr/VzLmx6GtBg==",
+      "public_key_id": "028ee8f45715317a"
+    },
+    {
+      "seq": 2,
+      "event": {
+        "event_id": "evt_48550fd673404ecb",
+        "timestamp_utc": "2026-12-25T19:42:32.549603Z",
+        "event_type": "REHYDRATE",
+        "tenant_id": "tenant-alpha",
+        "session_id": "sess-001",
+        "route_name": "enterprise-standard",
+        "entity_counts": {
+          "BANK_ACCOUNT": 1,
+          "EMAIL": 1,
+          "ID_ADDRESS": 1,
+          "MSISDN": 1,
+          "NIK": 1,
+          "NPWP": 1
+        },
+        "tokens_touched": [
+          "<TOK:NIK:973eaf60>",
+          "<TOK:NPWP:5810f878>",
+          "<TOK:MSISDN:f7686b93>",
+          "<TOK:EMAIL:a57eb783>",
+          "<TOK:BANK_ACCOUNT:c0edacd3>",
+          "<TOK:ID_ADDRESS:ee31392c>"
+        ],
+        "input_sha256": "544caa3befd1f750a14d2b39fed884ff4bb3254c4cb611055e21037c7500fbec",
+        "output_sha256": "e61635e515c01dc28b84211aa5c659dcaefd2c4a986dbbb3d4b6e7c4ca263222",
+        "retention_days": 365,
+        "retention_expires_utc": "2027-12-25T19:42:32.549603Z",
+        "status": "OK",
+        "reason": ""
+      },
+      "prev_hash": "3afa47ac0be3f4db4357945fceccb57cc55c9819f58f1b4fa041fb59e087aaf9",
+      "entry_hash": "f2e0060d13fd31cb970b5f99960d47518a97648fef94e086dd6521b8a1de88bf",
+      "signature_b64": "BoZE39JhLw6FCrogRNPWc97Vb6Y71bJLe5GquASB8eefF9n6sleI/rdQDSuhdTAPkjueVfUEO1zun7Y0m1UBCQ==",
+      "public_key_id": "028ee8f45715317a"
+    },
+    {
+      "seq": 3,
+      "event": {
+        "event_id": "evt_d04492c74ca54949",
+        "timestamp_utc": "2026-12-25T19:42:32.552393Z",
+        "event_type": "REHYDRATE_DENIED",
+        "tenant_id": "tenant-beta",
+        "session_id": "sess-001",
+        "route_name": "enterprise-standard",
+        "entity_counts": {},
+        "tokens_touched": [
+          "<TOK:NIK:973eaf60>"
+        ],
+        "input_sha256": "544caa3befd1f750a14d2b39fed884ff4bb3254c4cb611055e21037c7500fbec",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "retention_days": 365,
+        "retention_expires_utc": "2027-12-25T19:42:32.552393Z",
+        "status": "DENIED",
+        "reason": "cross_tenant_or_session_mismatch"
+      },
+      "prev_hash": "f2e0060d13fd31cb970b5f99960d47518a97648fef94e086dd6521b8a1de88bf",
+      "entry_hash": "f768e778a421add85929896720a48bbf2f408efaf1cb4ec7edc7ed1d76daa8f0",
+      "signature_b64": "8BX22l3zDs8j3J9Wc63WGnxQTPqhjjifswEkcrKn2UzTTe+VrEYr3geUHHwfhaFER//rZwAXJ2SYFdRlvpJuCQ==",
+      "public_key_id": "028ee8f45715317a"
+    },
+    {
+      "seq": 4,
+      "event": {
+        "event_id": "evt_518905790f1d400b",
+        "timestamp_utc": "2026-12-25T19:42:32.554873Z",
+        "event_type": "SCRUB",
+        "tenant_id": "tenant-alpha",
+        "session_id": "sess-002",
+        "route_name": "analytics-anon",
+        "entity_counts": {
+          "BANK_ACCOUNT": 1,
+          "EMAIL": 1,
+          "ID_ADDRESS": 1,
+          "MSISDN": 1,
+          "NIK": 1,
+          "NPWP": 1,
+          "PAYMENT_CARD": 1
+        },
+        "tokens_touched": [],
+        "input_sha256": "4d402da749e102b564fd6fe23e082717f8ec67099e0b0041d1d6e45e3427fe8b",
+        "output_sha256": "0069a410a6c749acb5bd16092132cb7d1a0bfd4a0306b6afbab85ff64c6c45c1",
+        "retention_days": 365,
+        "retention_expires_utc": "2027-12-25T19:42:32.554873Z",
+        "status": "OK",
+        "reason": ""
+      },
+      "prev_hash": "f768e778a421add85929896720a48bbf2f408efaf1cb4ec7edc7ed1d76daa8f0",
+      "entry_hash": "647cd7ab5813d53287e862e778682a5ed5d7f60f5846e4bd9e5da5819d36e8db",
+      "signature_b64": "KEIRi2edBnjz7UgWtnIlRLrPLv7B6gKeEsG6+rBeH7b4A9GRREwD1AhekSRZ9FMpvF5iyWKW5AOQmChQ8yguBg==",
+      "public_key_id": "028ee8f45715317a"
+    }
+  ]
+}
